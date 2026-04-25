@@ -1,0 +1,1397 @@
+<!--
+Author: http://webthemez.com
+Note: Donate to remove backlink/credits in the footer(webthemez.com)--
+Any help: webthemez@gmail.com
+Licence: Creative Commons Attribution 3.0** - http://creativecommons.org/licenses/by/3.0/
+-->
+<!doctype html>
+<!--[if IE 7 ]>    <html lang="en-gb" class="isie ie7 oldie no-js"> <![endif]-->
+<!--[if IE 8 ]>    <html lang="en-gb" class="isie ie8 oldie no-js"> <![endif]-->
+<!--[if IE 9 ]>    <html lang="en-gb" class="isie ie9 no-js"> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en-gb" class="no-js">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <!--[if lt IE 9]> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <![endif]-->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LS7MF5WZL1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-LS7MF5WZL1');
+    </script>
+    <title>Safora Holidays - Single page website</title>
+    <meta name="description" content="Safora Holidays">
+    <meta name="author" content="WebThemez">
+    <!--[if lt IE 9]>
+        <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <!--[if lte IE 8]>
+		<script type="text/javascript" src="http://explorercanvas.googlecode.com/svn/trunk/excanvas.js"></script>
+	<![endif]-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/isotope.css" media="screen" />
+    <link rel="stylesheet" href="js/fancybox/jquery.fancybox.css" type="text/css" media="screen" />
+    <link rel="stylesheet" type="text/css" href="css/da-slider.css" />
+    <!-- Owl Carousel Assets -->
+    <link href="js/owl-carousel/owl.carousel.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- Font Awesome -->
+    <link href="font/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- CSS for Floating Social Icons -->
+    <style>
+    .floating-social-icons {
+        position: fixed;
+        right: 20px;
+        bottom: 80px;
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .floating-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        font-size: 20px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    }
+    
+    .floating-icon:hover {
+        transform: scale(1.1);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    }
+    
+    .whatsapp-icon {
+        background-color: #25D366;
+        color: white;
+    }
+    
+    .phone-icon {
+        background-color: #007bff;
+        color: white;
+    }
+    
+    @media (max-width: 768px) {
+        .floating-social-icons {
+            right: 15px;
+            bottom: 70px;
+        }
+        
+        .floating-icon {
+            width: 45px;
+            height: 45px;
+            font-size: 18px;
+        }
+    }
+    
+    /* Premium Travel Discount Modal Styles */
+    .discount-modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.7);
+        backdrop-filter: blur(5px);
+        z-index: 9999;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+    }
+    
+    .discount-modal-overlay.show {
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .discount-modal {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0.8);
+        background: white;
+        border-radius: 20px;
+        max-width: 550px;
+        width: 90%;
+        max-height: 90vh;
+        overflow-y: auto;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+        z-index: 10000;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+    }
+    
+    .discount-modal-overlay.show .discount-modal {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .discount-modal-close {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: #f8f9fa;
+        border: none;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+        color: #6c757d;
+        cursor: pointer;
+        z-index: 10001;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .discount-modal-close:hover {
+        background: #e9ecef;
+        color: #495057;
+        transform: rotate(90deg);
+    }
+    
+    .discount-modal-header {
+        padding: 40px 40px 20px;
+        text-align: center;
+        position: relative;
+    }
+    
+    .discount-modal-badge {
+        display: inline-block;
+        background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+        color: white;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 15px;
+        animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.8; }
+    }
+    
+    .discount-modal-headline {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        color: #2c3e50;
+        margin: 0 0 20px;
+        line-height: 1.2;
+    }
+    
+    .discount-modal-discount {
+        margin-bottom: 15px;
+    }
+    
+    .discount-percentage {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 48px;
+        font-weight: 800;
+        background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        display: inline-block;
+    }
+    
+    .discount-modal-subheading {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        color: #6c757d;
+        margin: 0;
+        font-weight: 400;
+    }
+    
+    .discount-modal-body {
+        padding: 20px 40px;
+    }
+    
+    .discount-modal-features {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .feature-item {
+        display: flex;
+        align-items: center;
+        padding: 12px 0;
+        border-bottom: 1px solid #f1f3f4;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    
+    .feature-item:last-child {
+        border-bottom: none;
+    }
+    
+    .feature-icon {
+        font-size: 18px;
+        margin-right: 15px;
+        width: 24px;
+        text-align: center;
+    }
+    
+    .feature-text {
+        font-size: 15px;
+        color: #495057;
+        font-weight: 500;
+    }
+    
+    .code-highlight {
+        background: linear-gradient(45deg, #20c997, #17a2b8);
+        color: white;
+        padding: 2px 8px;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    
+    .discount-modal-footer {
+        padding: 20px 40px 40px;
+        display: flex;
+        gap: 15px;
+        flex-direction: column;
+    }
+    
+    .btn-primary-discount {
+        background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+        border: none;
+        color: white;
+        padding: 16px 24px;
+        border-radius: 12px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+        text-transform: none;
+        letter-spacing: 0.5px;
+    }
+    
+    .btn-primary-discount:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+        background: linear-gradient(45deg, #ff5252, #ff7043);
+    }
+    
+    .btn-secondary-discount {
+        background: transparent;
+        border: 2px solid #20c997;
+        color: #20c997;
+        padding: 14px 24px;
+        border-radius: 12px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-transform: none;
+        letter-spacing: 0.5px;
+    }
+    
+    .btn-secondary-discount:hover {
+        background: #20c997;
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(32, 201, 151, 0.3);
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .discount-modal {
+            width: 95%;
+            max-width: none;
+        }
+        
+        .discount-modal-header {
+            padding: 30px 25px 15px;
+        }
+        
+        .discount-modal-headline {
+            font-size: 24px;
+        }
+        
+        .discount-percentage {
+            font-size: 36px;
+        }
+        
+        .discount-modal-subheading {
+            font-size: 14px;
+        }
+        
+        .discount-modal-body {
+            padding: 15px 25px;
+        }
+        
+        .discount-modal-footer {
+            padding: 15px 25px 30px;
+        }
+        
+        .feature-item {
+            padding: 10px 0;
+        }
+        
+        .feature-text {
+            font-size: 14px;
+        }
+        
+        .btn-primary-discount,
+        .btn-secondary-discount {
+            font-size: 15px;
+            padding: 14px 20px;
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .discount-modal-headline {
+            font-size: 22px;
+        }
+        
+        .discount-percentage {
+            font-size: 32px;
+        }
+        
+        .discount-modal-footer {
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .btn-primary-discount,
+        .btn-secondary-discount {
+            width: 100%;
+        }
+    }
+    
+    /* Responsive Design for Package Cards */
+    @media (max-width: 768px) {
+        .package-category {
+            font-size: 28px;
+        }
+        
+        .modern-package-card {
+            margin-bottom: 20px;
+        }
+        
+        .package-image-wrapper {
+            height: 180px;
+        }
+        
+        .package-content {
+            padding: 20px;
+        }
+        
+        .package-title {
+            font-size: 20px;
+        }
+        
+        .package-price .amount {
+            font-size: 28px;
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .package-category {
+            font-size: 24px;
+        }
+        
+        .package-image-wrapper {
+            height: 160px;
+        }
+        
+        .package-content {
+            padding: 15px;
+        }
+        
+        .package-title {
+            font-size: 18px;
+        }
+        
+        .package-price .amount {
+            font-size: 24px;
+        }
+        
+        .package-btn {
+            padding: 12px;
+            font-size: 14px;
+        }
+    }
+    
+    .package-toggle-btn {
+        background: white;
+        border: 2px solid #e9ecef;
+        padding: 12px 24px;
+        border-radius: 25px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        min-width: 140px;
+    }
+    
+    .package-toggle-btn.active {
+        background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+        color: white;
+        border-color: #ff6b6b;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+    }
+    
+    .package-toggle-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .explore-now-btn {
+        background: linear-gradient(45deg, #20c997, #17a2b8);
+        border: none;
+        color: white;
+        padding: 15px 30px;
+        border-radius: 12px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-transform: none;
+        letter-spacing: 0.5px;
+        box-shadow: 0 4px 15px rgba(32, 201, 151, 0.3);
+    }
+    
+    .explore-now-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(32, 201, 151, 0.4);
+        background: linear-gradient(45deg, #1ea085, #14927b);
+    }
+    
+    .packages-container {
+        transition: all 0.3s ease;
+    }
+    
+    .package-section {
+        display: none;
+    }
+    
+    .package-section.active {
+        display: block;
+        animation: fadeIn 0.5s ease;
+    }
+    
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar navbar-inverse" role="navigation">
+                <div class="navbar-header">
+                    <button type="button" id="nav-toggle" class="navbar-toggle" data-toggle="collapse" data-target="#main-nav">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a href="#" class="navbar-brand scroll-top logo"><b>Safora Holidays</b></a>
+                </div>
+                <!--/.navbar-header-->
+                <div id="main-nav" class="collapse navbar-collapse">
+                    <ul class="nav navbar-nav" id="mainNav">
+                        <li class="active"><a href="#home" class="scroll-link">Home</a></li>
+                        <li><a href="#aboutUs" class="scroll-link">About Us</a></li>
+                        <li><a href="#packages" class="scroll-link">Packages</a></li>
+                        <li><a href="#portfolio" class="scroll-link">Gallery</a></li>
+                        <li><a href="#blog" class="scroll-link">Blog</a></li>
+                        <li><a href="#faq" class="scroll-link">Gallery</a></li>
+                        <li><a href="#contactUs" class="scroll-link">Contact Us</a></li>
+                    </ul>
+                </div>
+                <!--/.navbar-collapse-->
+            </nav>
+            <!--/.navbar-->
+        </div>
+        <!--/.container-->
+    </header>
+    <!--/.header-->
+    <div id="#top"></div>
+    <section id="home">
+        <div class="banner-container">
+           <img src="images/banner-bg.png" alt="banner" />
+            <div class="container banner-content">
+                <div id="da-slider" class="da-slider">
+                    <div class="da-slide">
+<h2>Journey Beyond the Ordinary</h2>
+    <p>Discover handcrafted escapes where luxury meets wonder, tailored exclusively for you.</p>
+    <a href="#" class="da-link">Begin Your Journey</a>
+    <div class="da-img"></div>
+</div>
+
+<div class="da-slide">
+<h2>Luxury Travel Starts Here</h2>
+    <p>Bespoke itineraries designed for the discerning traveler, blending elegance with adventure.</p>
+    <a href="#" class="da-link">Explore Exclusive Packages</a>
+    <div class="da-img"></div>
+</div>
+
+<div class="da-slide">
+<h2>Your Story Begins Here</h2>
+    <p>Elevated experiences, seamless journeys, and moments that become cherished memories.</p>
+    <a href="#" class="da-link">Start Your Adventure</a>
+    <div class="da-img"></div>
+</div>
+				<!--  <nav class="da-arrows">
+                        <span class="da-arrows-prev"></span>
+                        <span class="da-arrows-next"></span>
+                    </nav> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="introText">
+        <div class="container">
+            <div class="text-center">
+            <h1>Crafted Journeys. Unforgettable Stories.</h1>
+              <p>At Safora Holidays, we don't just plan trips — we design extraordinary experiences. From secluded island retreats to majestic mountain escapes, every journey is meticulously curated to reflect your dreams and exceed your expectations.</p>
+            </div>
+        </div>
+
+    </section>
+	<section id="service" class="home-section page-section section appear clearfix secPad bg-gray">
+		<div class="text-center">
+		<div class="container">
+		<div class="heading text-center">
+                <!-- Heading -->
+                <h2>Our Signature Services</h2>
+                <p>Every detail considered. Every moment designed. From concept to completion, we orchestrate journeys that inspire and delight.</p>
+            </div>
+        <div class="row animatedParent">
+            <div class="col-xs-6 col-sm-4 col-md-4">
+                <div class="service-box">
+					<div class="service-icon">
+						<span class="fa fa-tag fa-2x"></span> 
+					</div>
+					<div class="service-desc">						
+						<h5>Bespoke Itineraries</h5>
+						<div class="divider-header"></div>
+						<p>
+						Custom-crafted journeys designed around your passions, from culinary expeditions to architectural wonders. Every day planned to perfection.<br/>
+						</p>
+						<a href="#" class="btn btn-skin">Discover</a>
+					</div>
+                </div>
+            </div>
+			<div class="col-xs-6 col-sm-4 col-md-4">
+                <div class="service-box">
+					<div class="service-icon">
+						<span class="fa fa-plane fa-2x"></span> 
+					</div>
+					<div class="service-desc">
+						<h5>Seamless Logistics</h5>
+						<div class="divider-header"></div>
+						<p>
+						From private transfers to priority boarding, we orchestrate every logistical detail so your journey flows effortlessly from departure to return.<br/>
+						</p>
+						<a href="#" class="btn btn-skin">Discover</a>
+					</div>
+                </div>
+            </div>
+			<div class="col-xs-6 col-sm-4 col-md-4">
+                <div class="service-box">
+					<div class="service-icon">
+						<span class="fa fa-heart fa-2x"></span> 
+					</div>
+					<div class="service-desc">
+						<h5>Curated Stays</h5>
+						<div class="divider-header"></div>
+						<p>
+						Handpicked accommodations that match your style — from boutique heritage properties to ultra-luxury resorts with unmatched service and stunning locations.<br/>
+						</p>
+						<a href="#" class="btn btn-skin">Discover</a>
+					</div>
+                </div>
+            </div>
+
+        </div>		
+		</div>
+		</div>
+	</section>
+    <!--About-->
+    <section id="aboutUs" class="secPad">
+    	<div class="container">
+
+            <div class="heading text-center">
+                <!-- Heading -->
+                <h2>About Us</h2>
+                <p>Where passion for travel meets unparalleled expertise</p>
+            </div>
+            <div class="row">
+            <div class="col-md-4">
+                <img src="images/banner-bg1.png"  alt="Beautiful Travel Destination" class="img-responsive img-thumbnail">
+            </div>
+            <div class="col-md-8">
+                        <p>Safora Holidays is a luxury travel design studio founded on the belief that extraordinary journeys begin with extraordinary vision. For over 15 years, we have curated bespoke experiences for discerning travelers who seek more than destinations — they seek transformation. Our reputation is built on discretion, creativity, and an unwavering commitment to excellence.</p> 
+                          <p>Our team of seasoned travel architects combines deep local knowledge with global perspective. From securing exclusive access to private estates and heritage palaces to arranging intimate culinary encounters with Michelin-starred chefs, we craft moments that resonate long after the journey ends.</p> 
+                           <p>We believe true luxury lies in the details: the perfectly timed sunset dinner, the surprise upgrade to a suite with a story, the local guide who becomes a friend. At Safora Holidays, we don't just plan trips — we orchestrate experiences that become the chapters of your life's most cherished stories.</p>
+                    </div>
+                </div>
+            
+         	</div>   
+    </section>
+       
+
+   <!--Package-->
+    <section id="packages" class="secPad">
+        <div class="container">
+            <div class="heading text-center">
+                <!-- Heading -->
+                <h2>Curated Destinations</h2>
+                <p>Explore our collection of extraordinary journeys, each meticulously designed to immerse you in the world's most captivating places. From hidden gems to iconic landmarks, every destination tells a story.</p>
+            </div>
+            
+            <!-- Domestic Packages -->
+            <div class="row">
+                <div class="col-md-12">
+                    <h3 class="text-center package-category">Discover India</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-6.png" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>Mountain Adventure</h3>
+                                <p>Conquer the world's highest peaks and enjoy breathtaking mountain views.</p>
+                            
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-7.jpg" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>Indian Heritage</h3>
+                                <p>Explore the rich cultural heritage and majestic landmarks of India.</p>
+                                
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-8.png" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>Island Paradise</h3>
+                                <p>Relax on pristine beaches and enjoy tropical island life.</p>
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-5.png" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>Spiritual Escape</h3>
+                                <p>Experience peace, culture, and spiritual vibes by the sacred riverside</p>
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- International Packages -->
+            <div class="row" style="margin-top: 40px;">
+                <div class="col-md-12">
+                    <h3 class="text-center package-category">World Expeditions</h3>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-1.jpg" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>European Adventure</h3>
+                                <p>Experience the beauty of Europe with our comprehensive tour package covering major cities and landmarks.</p>
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-2.jpg" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>Asian Paradise</h3>
+                                <p>Discover the mystical beauty of Asia with visits to temples, beaches, and vibrant cities.</p>
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-3.jpg" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>American Dream</h3>
+                                <p>Explore the diverse landscapes of the Americas from New York to the Amazon rainforest.</p>
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="cuadro_intro_hover" style="background-color:#cccccc;">
+                        <p style="text-align:center;">
+                            <img src="images/pic/pic-4.jpg" class="img-responsive" alt="">
+                        </p>
+                        <div class="caption">
+                            <div class="blur"></div>
+                            <div class="caption-text">
+                                <h3>African Safari</h3>
+                                <p>Experience the thrill of wildlife safaris and explore the rich culture of Africa.</p>
+                                <a class="btn btn-default" href="#"><i class="fa fa-chevron-circle-right"> Book Now!</i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Quote-->
+    <section id="quote" class="bg-parlex">
+        <div class="parlex-back">
+            <div class="container secPad text-center">
+				<h2>"The World is a book, and those who do not travel read only a page."
+</h2><h3>-Saint Augustine</h3>
+            </div>
+            <!--/.container-->
+        </div>
+    </section>
+    
+    <!--Blog Section-->
+    <section id="blog" class="secPad">
+        <div class="container">
+            <div class="heading text-center">
+                <h2>Journals &amp; Insights</h2>
+                <p>Stories, inspiration, and expert perspectives from the world of luxury travel</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="blog-post">
+                        <h3>Top 10 Destinations for 2024</h3>
+                        <p>Discover the most amazing places to visit this year...</p>
+                        <div class="blog-content" style="display: none;">
+                            <p>From the pristine beaches of Bali to the historic streets of Rome, 2024 offers incredible travel opportunities. Explore emerging destinations like Georgia and Portugal, or revisit favorites like Japan and New Zealand. Our curated list includes hidden gems, cultural hotspots, and natural wonders that should be on every traveler's bucket list this year.</p>
+                        </div>
+                        <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="blog-post">
+                        <h3>Travel Tips for Beginners</h3>
+                        <p>Essential advice for first-time travelers...</p>
+                        <div class="blog-content" style="display: none;">
+                            <p>Start your travel journey with confidence! Learn how to pack efficiently, navigate airports, find affordable accommodations, and stay safe while exploring new places. We cover everything from visa requirements and travel insurance to money-saving tips and cultural etiquette. These essential guidelines will help you avoid common mistakes and make the most of your adventures.</p>
+                        </div>
+                        <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="blog-post">
+                        <h3>Budget Travel Guide</h3>
+                        <p>How to travel the world without breaking the bank...</p>
+                        <div class="blog-content" style="display: none;">
+                            <p>Travel smart and save money! Discover insider tips on finding cheap flights, budget accommodations, and free activities in expensive cities. Learn about off-season travel, house sitting, couch surfing, and other money-saving strategies. We'll show you how to eat like a local, use public transportation, and find hidden gems that won't hurt your wallet while still providing amazing experiences.</p>
+                        </div>
+                        <a href="#" class="btn btn-primary read-more-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!--FAQ Section-->
+    <section id="faq" class="secPad bg-gray">
+        <div class="container">
+            <div class="heading text-center">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about crafting your perfect journey with us</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="faq-item">
+                        <h4>How do I book a tour?</h4>
+                        <p>You can book a tour through our website or by contacting our customer service team.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What payment methods do you accept?</h4>
+                        <p>We accept all major credit cards, debit cards, and online payment methods.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can I customize my travel package?</h4>
+                        <p>Yes, we offer customizable packages to suit your specific needs and preferences.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="faq-item">
+                        <h4>Do you offer group discounts?</h4>
+                        <p>Yes, we offer special discounts for groups of 10 or more people.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What is your cancellation policy?</h4>
+                        <p>We offer flexible cancellation policies with full refund up to 48 hours before departure.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Do you provide travel insurance?</h4>
+                        <p>Yes, we offer comprehensive travel insurance options for all our packages.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="testimonial" class="page-section section appear clearfix secPad">
+    <div class="container">
+  <div class="row">
+            <div class="col-md-12">
+                <div class="carousel slide" data-ride="carousel" id="quote-carousel">
+                    <!-- Bottom Carousel Indicators -->
+                    <ol class="carousel-indicators">
+                        <li data-target="#quote-carousel" data-slide-to="0" class="active"></li>
+                        <li data-target="#quote-carousel" data-slide-to="1" class=""></li>
+                        <li data-target="#quote-carousel" data-slide-to="2" class=""></li>
+                    </ol>
+
+                    <!-- Carousel Slides / Quotes -->
+                    <div class="carousel-inner">
+                        <!-- Quote 1 -->
+                        <div class="item active">
+                            <blockquote>
+                                <div class="row">
+                                    <div class="col-sm-3 text-center">
+                                        <img class="img-circle" src="images/person_1.png" style="width: 100px; height: 100px;">
+                                    </div>
+                                    <div class="col-sm-9">
+                                        <p>Safora Holidays made our honeymoon absolutely perfect! The attention to detail and personalized service exceeded our expectations. We'll definitely book with them again.</p>
+                                        <small>Priya Sharma, Delhi</small>
+                                    </div>
+                                </div>
+                            </blockquote>
+                        </div>
+                        <!-- Quote 2 -->
+                        <div class="item">
+                            <blockquote>
+                                <div class="row">
+                                    <div class="col-sm-3 text-center">
+                                        <img class="img-circle" src="images/person_2.png" style="width: 100px; height: 100px;">
+                                    </div>
+                                    <div class="col-sm-9">
+                                        <p>The European tour package was amazing! Everything was well-organized from flights to hotels. Our tour guide was knowledgeable and friendly. Highly recommended!</p>
+                                        <small>Rahul Verma, Mumbai</small>
+                                    </div>
+                                </div>
+                            </blockquote>
+                        </div>
+                        <!-- Quote 3 -->
+                        <div class="item">
+                            <blockquote>
+                                <div class="row">
+                                    <div class="col-sm-3 text-center">
+                                        <img class="img-circle" src="images/person_3.png" style="width: 100px; height: 100px;">
+                                    </div>
+                                    <div class="col-sm-9">
+                                        <p>I've traveled with many agencies, but Safora Holidays stands out for their exceptional customer service and value for money. Our Kerala trip was unforgettable!</p>
+                                        <small>Anjali Patel, Bangalore</small>
+                                    </div>
+                                </div>
+                            </blockquote>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Buttons Next/Prev -->
+                    <a data-slide="prev" href="#quote-carousel" class="left carousel-control"><i class="fa fa-chevron-left"></i></a>
+                    <a data-slide="next" href="#quote-carousel" class="right carousel-control"><i class="fa fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+         
+  </div>
+  </section>
+   <!--Portfolio-->
+    <section id="portfolio" class="page-section section appear clearfix secPad">
+        <div class="container">
+
+            <div class="heading text-center">
+                <!-- Heading -->
+                <h2>Gallery</h2>
+                <p>Explore our collection of stunning travel destinations and memorable moments captured from our tours around the world.</p>
+            </div>
+
+            <div class="row">            
+                <div class="col-md-12">
+                    <div class="row">
+                        <div class="portfolio-items isotopeWrapper clearfix" id="3">
+
+                            <article class="col-sm-4 isotopeItem webdesign">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img1.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img1.jpg" class="fancybox">                                                
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="col-sm-4 isotopeItem photography">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img2.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img2.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <article class="col-sm-4 isotopeItem photography">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img3.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img3.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="col-sm-4 isotopeItem print">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img4.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img4.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="col-sm-4 isotopeItem photography">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img5.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img5.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="col-sm-4 isotopeItem webdesign">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img6.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img6.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="col-sm-4 isotopeItem print">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img7.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img7.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="col-sm-4 isotopeItem photography">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img8.jpg" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img8.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="col-sm-4 isotopeItem print">
+                                <div class="portfolio-item">
+                                    <img src="images/portfolio/img9.png" alt="" />
+                                    <div class="portfolio-desc align-center">
+                                        <div class="folio-Get It!">
+                                            <a href="images/portfolio/img9.jpg" class="fancybox">
+                                                <i class="fa fa-arrows-alt fa-2x"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+	<!--Contact -->
+    <section id="contactUs" class="page-section secPad">
+        <div class="container">
+
+            <div class="row">
+                <div class="heading text-center">
+                    <!-- Heading -->
+                    <h2>Begin Your Journey</h2>
+                    <p>Ready to embark on an extraordinary adventure? Reach out and let us craft your perfect escape.</p>
+                </div>
+            </div>
+
+            <div class="row mrgn30">
+
+                <form method="post" action="" id="contactfrm" role="form">
+
+                    <div class="col-sm-4">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" class="form-control" name="name" id="name" placeholder="Enter name" title="Please enter your name (at least 2 characters)">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" class="form-control" name="email" id="email" placeholder="Enter email" title="Please enter a valid email address">
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="form-group">
+                            <label for="comments">Comments</label>
+                            <textarea name="comment" class="form-control" id="comments" cols="3" rows="5" placeholder="Enter your message…" title="Please enter your message (at least 10 characters)"></textarea>
+                        </div>
+                        <button name="submit" type="submit" class="btn btn-lg btn-primary" id="submit">Submit</button>
+                        <div class="result"></div>
+                    </div>
+                </form>
+                <div class="col-sm-4">
+                    <h4>Address:</h4>
+                    <address>
+                        Safora Holidays<br>
+                        Sec 12, Mayur Vihar<br>
+                        Delhi, 110091 India
+                        <br>
+                    </address>
+                    <h4>Phone:</h4>
+                    <address>
+                        12345-49589<br>
+                    </address>
+                </div>
+            </div>
+        </div>
+        <!--/.container-->
+    </section>
+    <footer>
+        <div class="container">
+            <div class="social text-center">
+                <p>Connect with us </p>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="https://www.instagram.com/saforaholidays/?hl=en" target="_blank"><i class="fa fa-instagram"></i></a>
+            </div>
+
+            <div class="clear"></div>
+            <!--CLEAR FLOATS-->
+        </div>
+    </footer>
+    <!--/.page-section-->
+    <section class="copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-12 text-center">
+                    © 2024 Safora Holidays. All Rights Reserved.
+                </div>
+            </div>
+            <!-- / .row -->
+        </div>
+    </section>
+    <a href="#top" class="topHome"><i class="fa fa-chevron-up fa-2x"></i></a>
+
+    <!-- Floating Social Icons -->
+    <div class="floating-social-icons">
+        <a href="https://wa.me/919876543210" target="_blank" class="floating-icon whatsapp-icon" title="Contact on WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" style="width:24px;height:24px;"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 185.6-186.6 185.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.2 5.7 23.5 9.1 31.5 11.7 13.2 4.2 25.2 3.6 34.7 2.2 10.6-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+        </a>
+        <a href="tel:+919876543210" class="floating-icon phone-icon" title="Call Us">
+            <i class="fa fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" role="dialog" aria-labelledby="bookingModalLabel">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <h4 class="modal-title" id="bookingModalLabel">Book Your Dream Trip</h4>
+                </div>
+                <div class="modal-body">
+                    <form id="modalBookingForm">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="modalName">Full Name *</label>
+                                    <input type="text" class="form-control" id="modalName" required placeholder="Enter your full name">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="modalEmail">Email *</label>
+                                    <input type="email" class="form-control" id="modalEmail" required placeholder="Enter your email">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="modalPhone">Phone *</label>
+                                    <input type="tel" class="form-control" id="modalPhone" required placeholder="Enter your phone number">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="modalDestination">Preferred Destination *</label>
+                                    <select class="form-control" id="modalDestination" required>
+                                        <option value="">Select Destination</option>
+                                        <option value="Europe">Europe</option>
+                                        <option value="Asia">Asia</option>
+                                        <option value="Americas">Americas</option>
+                                        <option value="Africa">Africa</option>
+                                        <option value="Australia">Australia</option>
+                                        <option value="India">India</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="modalDate">Travel Date *</label>
+                                    <input type="date" class="form-control" id="modalDate" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="modalDuration">Duration *</label>
+                                    <select class="form-control" id="modalDuration" required>
+                                        <option value="">Select Duration</option>
+                                        <option value="3-5 days">3-5 days</option>
+                                        <option value="1 week">1 week</option>
+                                        <option value="2 weeks">2 weeks</option>
+                                        <option value="1 month">1 month</option>
+                                        <option value="More than 1 month">More than 1 month</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="modalPackage">Selected Package</label>
+                            <input type="text" class="form-control" id="modalPackage" readonly placeholder="Package will be shown here">
+                        </div>
+                        <div class="form-group">
+                            <label for="modalMessage">Special Requirements</label>
+                            <textarea class="form-control" id="modalMessage" rows="4" placeholder="Tell us about your special requirements or preferences"></textarea>
+                        </div>
+                        <div class="alert alert-success" id="bookingSuccess" style="display: none;">
+                            <strong>Success!</strong> Your booking request has been submitted. We will contact you soon!
+                        </div>
+                        <div class="alert alert-danger" id="bookingError" style="display: none;">
+                            <strong>Error!</strong> Please fill in all required fields.
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" id="submitBooking">Submit Booking</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--[if lte IE 8]><script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script><![endif]-->
+    <script src="js/modernizr-latest.js"></script>
+    <script src="js/jquery-1.8.2.min.js" type="text/javascript"></script>
+    <script src="js/bootstrap.min.js" type="text/javascript"></script>
+    <script src="js/jquery.isotope.min.js" type="text/javascript"></script>
+    <script src="js/fancybox/jquery.fancybox.pack.js" type="text/javascript"></script>
+    <script src="js/jquery.nav.js" type="text/javascript"></script>
+    <script src="js/jquery.cslider.js" type="text/javascript"></script>
+    <script src="js/custom.js" type="text/javascript"></script>
+    <script src="js/owl-carousel/owl.carousel.js"></script>
+    
+    <!-- Custom JavaScript for Booking Modal -->
+    <script>
+    $(document).ready(function() {
+        // Function to open booking modal with package name
+        function openBookingModal(packageName) {
+            $('#modalPackage').val(packageName || 'General Inquiry');
+            $('#bookingModal').modal('show');
+        }
+        
+        // Handle all Book Now buttons (excluding Read More buttons)
+        $(document).on('click', '.da-link, .btn-default:not(.read-more-btn)', function(e) {
+            e.preventDefault();
+            var packageName = '';
+            
+            // Get package name based on context
+            if ($(this).closest('.da-slide').length) {
+                var slideTitle = $(this).closest('.da-slide').find('h2').text();
+                packageName = slideTitle || 'Travel Package';
+            } else if ($(this).closest('.blog-post').length) {
+                var blogTitle = $(this).closest('.blog-post').find('h3').text();
+                packageName = blogTitle || 'Blog Package';
+            } else if ($(this).closest('.cuadro_intro_hover').length) {
+                var packageTitle = $(this).closest('.cuadro_intro_hover').find('h3').text();
+                packageName = packageTitle || 'Travel Package';
+            } else {
+                packageName = 'Travel Package';
+            }
+            
+            // Ensure packageName is not empty or undefined
+            if (!packageName || packageName.trim() === '') {
+                packageName = 'Travel Package';
+            }
+            
+            openBookingModal(packageName);
+        });
+        
+        // Handle form submission
+        $('#submitBooking').click(function() {
+            var name = $('#modalName').val().trim();
+            var email = $('#modalEmail').val().trim();
+            var phone = $('#modalPhone').val().trim();
+            var destination = $('#modalDestination').val();
+            var date = $('#modalDate').val();
+            var duration = $('#modalDuration').val();
+            
+            // Validation
+            if (!name || !email || !phone || !destination || !date || !duration) {
+                $('#bookingError').show();
+                $('#bookingSuccess').hide();
+                setTimeout(function() {
+                    $('#bookingError').hide();
+                }, 3000);
+                return;
+            }
+            
+            // Show success message
+            $('#bookingSuccess').show();
+            $('#bookingError').hide();
+            
+            // Reset form after 2 seconds
+            setTimeout(function() {
+                $('#modalBookingForm')[0].reset();
+                $('#bookingModal').modal('hide');
+                $('#bookingSuccess').hide();
+            }, 2000);
+        });
+        
+        // Clear alerts when modal is closed
+        $('#bookingModal').on('hidden.bs.modal', function() {
+            $('#bookingSuccess').hide();
+            $('#bookingError').hide();
+            $('#modalBookingForm')[0].reset();
+        });
+        
+        // Blog Read More functionality
+        $('.read-more-btn').click(function(e) {
+            e.preventDefault();
+            var content = $(this).prev('.blog-content');
+            var currentText = $(this).text();
+            
+            if (content.is(':visible')) {
+                content.slideUp();
+                $(this).text('Read More');
+            } else {
+                content.slideDown();
+                $(this).text('Read Less');
+            }
+        });
+    });
+    </script>
+</body>
+</html>
