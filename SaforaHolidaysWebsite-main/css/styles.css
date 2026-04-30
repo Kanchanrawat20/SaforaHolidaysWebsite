@@ -1035,6 +1035,93 @@ footer {
     color: #FFFFFF;
 }
 
+ /* MOBILE RESPONSIVE STYLES - BLACKBOXAI */
+ * {
+   box-sizing: border-box;
+ }
+
+ img {
+   max-width: 100%;
+   height: auto;
+ }
+
+ /* Typography Scale */
+ h1 { font-size: 3em; line-height: 1.2; }
+ h2 { font-size: 2.5em; line-height: 1.3; }
+ h3, h4, h5 { font-size: 1.5em; }
+ p { font-size: 1.1em; line-height: 1.6; }
+
+ /* Section Paddings Responsive */
+ .secPad { padding: 40px 0; }
+ .header { height: auto; min-height: 60px; }
+
+ /* Navbar Mobile */
+ @media (max-width: 991px) {
+   .header .navbar-nav > li > a {
+     padding: 10px 15px !important;
+     margin: 5px 0 !important;
+     font-size: 16px;
+   }
+   .navbar-collapse.in { max-height: none; }
+   .navbar-brand { padding: 10px 15px !important; font-size: 1.5em; }
+ }
+
+ /* Tablet */
+@media (max-width: 991px) {
+   .secPad { padding: 50px 0; }
+   h1 { font-size: 2.5em; }
+   h2 { font-size: 2em; }
+   .banner-container { height: 500px !important; background-size: cover !important; }
+ }
+
+ /* Mobile */
+ @media (max-width: 768px) {
+   .secPad { padding: 30px 0; }
+   h1 { font-size: 2em; }
+   h2 { font-size: 1.6em; }
+   h3 { font-size: 1.3em; }
+   p { font-size: 1em; }
+   .header { min-height: 50px; }
+   .navbar-brand b { font-size: 1.3em !important; letter-spacing: 1px; }
+   .navbar-nav > li > a { font-size: 15px !important; padding: 8px 12px !important; }
+   .banner-container { height: 400px !important; }
+   .da-slide h2 { font-size: 2em; }
+   .da-slide p { font-size: 1.1em; width: 90% !important; }
+   .service-box { margin-bottom: 20px; padding: 20px 15px; text-align: center; }
+   .service-icon { margin: 0 auto 15px; }
+#packages .row > div { width: 100% !important; }
+#packages .col-md-3, .col-sm-6 { width: 50% !important; margin-bottom: 20px; }
+@media (min-width: 992px) { #packages .col-md-3 { width: 25% !important; } }
+   .cuadro_intro_hover { height: auto !important; min-height: 250px; }
+   .portfolio-item { margin-bottom: 15px; }
+#portfolio .col-sm-4 { width: 50%; }
+@media (max-width: 480px) { #portfolio .col-sm-4 { width: 100%; } }
+   .team-member { text-align: center; }
+   .team-socials i { margin: 2px; }
+   .carousel-caption h1 { font-size: 2.5em; }
+   .footer { padding: 20px 0; }
+   .social a { font-size: 24px; margin: 0 8px; }
+ }
+
+ /* Small Mobile */
+ @media (max-width: 480px) {
+   body { padding-top: 50px; }
+   .header { min-height: 45px; }
+   .secPad { padding: 20px 0; }
+   h1 { font-size: 1.8em; }
+   h2 { font-size: 1.4em; }
+   .banner-container { height: 300px !important; }
+   .da-slide h2 { font-size: 1.6em; }
+   .da-slide p { font-size: 1em; }
+   .navbar-brand { padding: 8px 10px !important; }
+   .navbar-nav > li > a { font-size: 14px !important; padding: 6px 10px !important; text-align: center; }
+   .service-desc h5 { font-size: 1.2em; }
+   .cuadro_intro_hover img { height: 200px; object-fit: cover; }
+   #quote-carousel img { width: 80px; height: 80px; }
+   .btn { padding: 12px 20px; font-size: 14px; min-width: 120px; }
+   .form-control { font-size: 16px; } /* Prevents zoom on iOS */
+ }
+
 .contact ul li {
     margin-bottom: 10px;
 }

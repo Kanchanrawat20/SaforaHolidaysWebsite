@@ -1,9 +1,9 @@
 .da-slider{
 	width: 100%;
-	min-width: 520px;
-	height: 500px;
+	min-width: 320px;
+	height: 400px;
 	position: relative;
-	margin: 4% auto;
+	margin: 2% auto;
 	overflow: hidden;
 	/*background: transparent url(../images/waves.gif) repeat 0% 0%;
 	border-top: 8px solid #efc34a;
@@ -55,25 +55,26 @@
 }
 .da-slide h2{
 	color: #fff;
-	font-size: 66px;
-	width: 50%;
-	top: 60px;
-	white-space: nowrap;
+	font-size: 2.5em;
+	width: 90%;
+	top: 40px;
+	white-space: normal;
 	z-index: 10;
 	text-shadow: 1px 1px 1px rgba(0,0,0,0.1); 
 	font-weight: 700;
+	line-height: 1.2;
 }
 .da-slide p{
-	width: 45%;
-	top: 155px;
+	width: 90%;
+	top: 120px;
 	color: #916c05;
-	font-size: 18px;
-	line-height: 26px;
-	height: 80px;
-	overflow: hidden;
+	font-size: 1.2em;
+	line-height: 1.4;
+	height: auto;
+	overflow: visible;
 	font-style: italic;
 	font-weight: 400;
-	font-style: italic;
+	margin-bottom: 20px;
 }
 .da-slide .da-img{
 	text-align: center;
